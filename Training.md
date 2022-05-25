@@ -35,6 +35,8 @@ Moving best model frak2021_gpu_1.mlmodel (0.9611597061157227) to frak2021_gpu_be
 
 ### Get the data
 
+**The information here is no longer valid.**
+
 ```
 mkdir Juristische_Konsilien_Tuebingen
 cd Juristische_Konsilien_Tuebingen
