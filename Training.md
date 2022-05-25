@@ -63,10 +63,12 @@ python3.9 -m venv venv3.9
 source venv3.9/bin/activate
 pip install -U pip setuptools wheel
 pip install kraken
+pip install -U torch torchvision --extra-index-url https://download.pytorch.org/whl/cu113
 ```
 
 ### Run training
 
+The training is running on a Debian GNU Linux server with Nvidia RTX A5000 GPU.
 ```
 (venv3.9) stweil@ocr-01:~/src/gitlab/scripta/escriptorium/Juristische_Konsilien_Tuebingen/Transkribus_Exporte$ time nice ketos train -f page -t list.train -e list.eval -o Juristische_Konsilien_Tuebingen -d cuda:0 --lag 20 -r 0.0001 -B 1 -w 0 -s '[1,120,0,1 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 S1(1x0)1,3 Lbx200 Do0.1,2 Lbx200 Do.1,2 Lbx200 Do]'
 WARNING:root:Torch version 1.11.0+cu113 has not been tested with coremltools. You may run into unexpected errors. Torch 1.10.2 is the most recent version that has been tested.
