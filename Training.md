@@ -152,7 +152,14 @@ stage 35/∞ ━━━━━━━━━━━━━━━━━━━━━━�
 stage 36/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 1:04:27 val_accuracy: 0.93875  early_stopping: 2/20 0.93919
 stage 37/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 1:05:49 val_accuracy: 0.94028  early_stopping: 0/20 0.94028
 stage 38/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 1:05:50 val_accuracy: 0.94112  early_stopping: 0/20 0.94112
-stage 39/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╺━━━━━━ 6095/7366 0:11:45 0:54:28 val_accuracy: 0.94112  early_stopping: 0/20 0.94112
+stage 39/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 1:06:05 val_accuracy: 0.93978  early_stopping: 1/20 0.94112
+stage 40/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 1:08:45 val_accuracy: 0.93922  early_stopping: 2/20 0.94112
+stage 41/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 1:09:56 val_accuracy: 0.94046  early_stopping: 3/20 0.94112
+stage 42/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 1:07:38 val_accuracy: 0.94186  early_stopping: 0/20 0.94186
+stage 43/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 1:09:34 val_accuracy: 0.93940  early_stopping: 1/20 0.94186
+stage 44/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 1:09:55 val_accuracy: 0.93909  early_stopping: 2/20 0.94186
+stage 45/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 1:10:04 val_accuracy: 0.94040  early_stopping: 3/20 0.94186
+stage 46/∞ ━━━━━━━━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1930/7366 0:51:25 0:18:01 val_accuracy: 0.94040  early_stopping: 3/20 0.94186
 ```
 
 ### Run training with augmentation
@@ -284,4 +291,86 @@ Moving best model Juristische_Konsilien_Tuebingen+_17.mlmodel (0.912592649459838
 real    151m8.293s
 user    2131m47.894s
 sys     1193m39.862s
+```
+
+Resume the training:
+
+```
+(venv3.9) stweil@ocr-01:~/src/gitlab/scripta/escriptorium/Juristische_Konsilien_Tuebingen/Transkribus_Exporte$ time nice ketos train -i Juristische_Konsilien_Tuebingen+_17.mlmodel -f page -t list.train -e list.eval -o Juristische_Konsilien_Tuebingen+ -d cuda:0 --augment --workers 16 -r 0.0001 -B 1 --min-epochs 200 --lag 10 -w 0 -s '[1,120,0,1 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 Mp2,2 Cr3,9,64 Do0
+.1,2 S1(1x0)1,3 Lbx200 Do0.1,2 Lbx200 Do.1,2 Lbx200 Do]'
+WARNING:root:scikit-learn version 1.1.1 is not supported. Minimum required version: 0.17. Maximum required version: 0.19.2. Disabling scikit-learn conversion API.
+WARNING:root:Torch version 1.11.0+cu113 has not been tested with coremltools. You may run into unexpected errors. Torch 1.10.2 is the most recent version that has been tested.
+[05/26/22 16:56:31] WARNING  alphabet mismatch: chars in training set only: {'Ü', '‡', 'û', '♃', '╒', 'ꝯ', 'º', 'ꝸ', '†', '=', 'X', '[', '½', ']', 'ꝟ', '’'} (not included in accuracy test during        train.py:304
+                             training)                                                                                                                                                                                
+Trainer already configured with model summary callbacks: [<class 'pytorch_lightning.callbacks.rich_model_summary.RichModelSummary'>]. Skipping setting a default `ModelSummary` callback.
+GPU available: True, used: True
+TPU available: False, using: 0 TPU cores
+IPU available: False, using: 0 IPUs
+HPU available: False, using: 0 HPUs
+`Trainer(val_check_interval=1.0)` was configured so validation will run at the end of the training epoch..
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+┏━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┓
+┃    ┃ Name      ┃ Type                     ┃ Params ┃
+┡━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━┩
+│ 0  │ net       │ MultiParamSequential     │  4.0 M │
+│ 1  │ net.C_0   │ ActConv2D                │  1.3 K │
+│ 2  │ net.Do_1  │ Dropout                  │      0 │
+│ 3  │ net.Mp_2  │ MaxPool                  │      0 │
+│ 4  │ net.C_3   │ ActConv2D                │ 40.0 K │
+│ 5  │ net.Do_4  │ Dropout                  │      0 │
+│ 6  │ net.Mp_5  │ MaxPool                  │      0 │
+│ 7  │ net.C_6   │ ActConv2D                │ 55.4 K │
+│ 8  │ net.Do_7  │ Dropout                  │      0 │
+│ 9  │ net.Mp_8  │ MaxPool                  │      0 │
+│ 10 │ net.C_9   │ ActConv2D                │  110 K │
+│ 11 │ net.Do_10 │ Dropout                  │      0 │
+│ 12 │ net.S_11  │ Reshape                  │      0 │
+│ 13 │ net.L_12  │ TransposedSummarizingRNN │  1.9 M │
+│ 14 │ net.Do_13 │ Dropout                  │      0 │
+│ 15 │ net.L_14  │ TransposedSummarizingRNN │  963 K │
+│ 16 │ net.Do_15 │ Dropout                  │      0 │
+│ 17 │ net.L_16  │ TransposedSummarizingRNN │  963 K │
+│ 18 │ net.Do_17 │ Dropout                  │      0 │
+│ 19 │ net.O_18  │ LinSoftmax               │ 48.5 K │
+└────┴───────────┴──────────────────────────┴────────┘
+Trainable params: 4.0 M                                                                                                                                                                                               
+Non-trainable params: 0                                                                                                                                                                                               
+Total params: 4.0 M                                                                                                                                                                                                   
+Total estimated model params size (MB): 16                                                                                                                                                                            
+stage 0/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:07:05 val_accuracy: 0.91661  early_stopping: 0/10 0.91661
+stage 1/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.89668  early_stopping: 1/10 0.91661
+stage 2/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.91540  early_stopping: 2/10 0.91661
+stage 3/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:21 val_accuracy: 0.92044  early_stopping: 0/10 0.92044
+stage 4/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:19 val_accuracy: 0.90824  early_stopping: 1/10 0.92044
+stage 5/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:24 val_accuracy: 0.91755  early_stopping: 2/10 0.92044
+stage 6/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:24 val_accuracy: 0.90014  early_stopping: 3/10 0.92044
+stage 7/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:26 val_accuracy: 0.91244  early_stopping: 4/10 0.92044
+stage 8/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:26 val_accuracy: 0.91060  early_stopping: 5/10 0.92044
+stage 9/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:07:02 val_accuracy: 0.91213  early_stopping: 6/10 0.92044
+stage 10/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:24 val_accuracy: 0.90397  early_stopping: 7/10 0.92044
+stage 11/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.92128  early_stopping: 0/10 0.92128
+stage 12/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:29 val_accuracy: 0.90992  early_stopping: 1/10 0.92128
+stage 13/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:26 val_accuracy: 0.92181  early_stopping: 0/10 0.92181
+stage 14/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.91278  early_stopping: 1/10 0.92181
+stage 15/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:24 val_accuracy: 0.92343  early_stopping: 0/10 0.92343
+stage 16/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:21 val_accuracy: 0.92577  early_stopping: 0/10 0.92577
+stage 17/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:21 val_accuracy: 0.92166  early_stopping: 1/10 0.92577
+stage 18/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:27 val_accuracy: 0.92197  early_stopping: 2/10 0.92577
+stage 19/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:25 val_accuracy: 0.92240  early_stopping: 3/10 0.92577
+stage 20/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:57 val_accuracy: 0.91297  early_stopping: 4/10 0.92577
+stage 21/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:24 val_accuracy: 0.92078  early_stopping: 5/10 0.92577
+stage 22/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.92418  early_stopping: 6/10 0.92577
+stage 23/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:22 val_accuracy: 0.92611  early_stopping: 0/10 0.92611
+stage 24/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:26 val_accuracy: 0.91758  early_stopping: 1/10 0.92611
+stage 25/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:25 val_accuracy: 0.92412  early_stopping: 2/10 0.92611
+stage 26/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:25 val_accuracy: 0.91991  early_stopping: 3/10 0.92611
+stage 27/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:21 val_accuracy: 0.92287  early_stopping: 4/10 0.92611
+stage 28/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:22 val_accuracy: 0.92069  early_stopping: 5/10 0.92611
+stage 29/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.92767  early_stopping: 0/10 0.92767
+stage 30/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:53 val_accuracy: 0.92234  early_stopping: 1/10 0.92767
+stage 31/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:07:41 val_accuracy: 0.92848  early_stopping: 0/10 0.92848
+stage 32/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:25 val_accuracy: 0.91652  early_stopping: 1/10 0.92848
+stage 33/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:27 val_accuracy: 0.92704  early_stopping: 2/10 0.92848
+stage 34/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:25 val_accuracy: 0.93280  early_stopping: 0/10 0.93280
+stage 35/∞ ━━━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 939/7366 0:05:37 0:00:50 val_accuracy: 0.93280  early_stopping: 0/10 0.93280
 ```
