@@ -474,19 +474,12 @@ stage 108/∞ ━━━━━━━━━━━━━━━━━━━━━━
 stage 108/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:26 val_accuracy: 0.93274  early_stopping: 25/10 0.93937
 stage 109/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:25 val_accuracy: 0.93274  early_stopping: 25/10 0.93937Trainer was signaled to stop but required minimum epochs (200) or minimum steps (None) has not been met. Training will continue...
 stage 109/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:25 val_accuracy: 0.92549  early_stopping: 26/10 0.93937
-stage 110/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.92549  early_stopping: 26/10 0.93937Trainer was signaled to stop but required minimum epochs (200) or minimum steps (None) has not been met. Training will continue...
 stage 110/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.93635  early_stopping: 27/10 0.93937
-stage 111/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.93635  early_stopping: 27/10 0.93937Trainer was signaled to stop but required minimum epochs (200) or minimum steps (None) has not been met. Training will continue...
 stage 111/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.93589  early_stopping: 28/10 0.93937
-stage 112/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.93589  early_stopping: 28/10 0.93937Trainer was signaled to stop but required minimum epochs (200) or minimum steps (None) has not been met. Training will continue...
 stage 112/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.92695  early_stopping: 29/10 0.93937
-stage 113/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:25 val_accuracy: 0.92695  early_stopping: 29/10 0.93937Trainer was signaled to stop but required minimum epochs (200) or minimum steps (None) has not been met. Training will continue...
 stage 113/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:25 val_accuracy: 0.93414  early_stopping: 30/10 0.93937
-stage 114/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:22 val_accuracy: 0.93414  early_stopping: 30/10 0.93937Trainer was signaled to stop but required minimum epochs (200) or minimum steps (None) has not been met. Training will continue...
 stage 114/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:22 val_accuracy: 0.92760  early_stopping: 31/10 0.93937
-stage 115/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.92760  early_stopping: 31/10 0.93937Trainer was signaled to stop but required minimum epochs (200) or minimum steps (None) has not been met. Training will continue...
 stage 115/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.93772  early_stopping: 32/10 0.93937
-stage 116/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:07:10 val_accuracy: 0.93772  early_stopping: 32/10 0.93937Trainer was signaled to stop but required minimum epochs (200) or minimum steps (None) has not been met. Training will continue...
 stage 116/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:07:10 val_accuracy: 0.93368  early_stopping: 33/10 0.93937
 stage 117/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:25 val_accuracy: 0.93947  early_stopping: 0/10 0.93947
 stage 118/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:21 val_accuracy: 0.93816  early_stopping: 1/10 0.93947
@@ -499,6 +492,37 @@ stage 124/∞ ━━━━━━━━━━━━━━━━━━━━━━
 stage 125/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:24 val_accuracy: 0.92788  early_stopping: 8/10 0.93947
 stage 126/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:26 val_accuracy: 0.94028  early_stopping: 0/10 0.94028
 stage 127/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:07:04 val_accuracy: 0.93582  early_stopping: 1/10 0.94028
-stage 128/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸━━━ 6757/7366 0:00:38 0:05:48 val_accuracy: 0.93582  early_stopping: 1/10 0.94028
-
+stage 128/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:25 val_accuracy: 0.92848  early_stopping: 2/10 0.94028
+stage 129/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:22 val_accuracy: 0.93598  early_stopping: 3/10 0.94028
+stage 130/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:24 val_accuracy: 0.92518  early_stopping: 4/10 0.94028
+stage 131/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.93461  early_stopping: 5/10 0.94028
+stage 132/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:24 val_accuracy: 0.92764  early_stopping: 6/10 0.94028
+stage 133/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:22 val_accuracy: 0.94162  early_stopping: 0/10 0.94162
+stage 134/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:26 val_accuracy: 0.94411  early_stopping: 0/10 0.94411
+stage 135/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.93835  early_stopping: 1/10 0.94411
+stage 136/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:28 val_accuracy: 0.93794  early_stopping: 2/10 0.94411
+stage 137/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:22 val_accuracy: 0.94000  early_stopping: 3/10 0.94411
+stage 138/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:57 val_accuracy: 0.93875  early_stopping: 4/10 0.94411
+stage 139/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.93735  early_stopping: 5/10 0.94411
+stage 140/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.93894  early_stopping: 6/10 0.94411
+stage 141/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.93327  early_stopping: 7/10 0.94411
+stage 142/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:26 val_accuracy: 0.93632  early_stopping: 8/10 0.94411
+stage 143/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:26 val_accuracy: 0.93729  early_stopping: 9/10 0.94411
+stage 144/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:26 val_accuracy: 0.92988  early_stopping: 10/10 0.94411
+stage 145/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:21 val_accuracy: 0.93181  early_stopping: 11/10 0.94411
+stage 146/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:29 val_accuracy: 0.93701  early_stopping: 12/10 0.94411
+stage 147/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:27 val_accuracy: 0.94056  early_stopping: 13/10 0.94411
+stage 148/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:07:03 val_accuracy: 0.94401  early_stopping: 14/10 0.94411
+stage 149/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:07:35 val_accuracy: 0.94548  early_stopping: 0/10 0.94548
+stage 150/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:23 val_accuracy: 0.92340  early_stopping: 1/10 0.94548
+stage 151/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:25 val_accuracy: 0.93997  early_stopping: 2/10 0.94548
+stage 152/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:29 val_accuracy: 0.93903  early_stopping: 3/10 0.94548
+stage 153/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:22 val_accuracy: 0.93421  early_stopping: 4/10 0.94548
+stage 154/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:31 val_accuracy: 0.93856  early_stopping: 5/10 0.94548
+stage 155/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:26 val_accuracy: 0.93860  early_stopping: 6/10 0.94548
+stage 156/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:25 val_accuracy: 0.92138  early_stopping: 7/10 0.94548
+stage 157/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:25 val_accuracy: 0.93825  early_stopping: 8/10 0.94548
+stage 158/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:27 val_accuracy: 0.93171  early_stopping: 9/10 0.94548
+stage 159/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:06:59 val_accuracy: 0.93087  early_stopping: 10/10 0.94548
+stage 160/∞ ━━━━━━━━━━━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━ 2427/7366 0:04:17 0:02:04 val_accuracy: 0.93087  early_stopping: 10/10 0.94548
 ```
