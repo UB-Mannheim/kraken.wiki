@@ -1,5 +1,15 @@
 # Training
 
+## Examples of trainings for kraken
+
+This sequence of examples was focused on getting a good kraken model for historic prints,
+especially for Fraktur script, but also with support for historic and modern Antiqua fonts.
+
+* https://github.com/UB-Mannheim/AustrianNewspapers/wiki/Training-with-Kraken
+* https://github.com/UB-Mannheim/digi-gt/wiki/Training#training-mit-kraken
+* https://github.com/UB-Mannheim/reichsanzeiger-gt/wiki/Training-with-Kraken
+* https://github.com/UB-Mannheim/digitue-gt/wiki/Training-with-Kraken
+
 ## frak2021
 
 The training used the same data sets for training and evaluation as a previous training which was done with Tesseract.
