@@ -2,6 +2,8 @@
 
 ### 2022-11-26
 
+#### Training with augmentation (failed)
+
 Training was started:
 
 ```
