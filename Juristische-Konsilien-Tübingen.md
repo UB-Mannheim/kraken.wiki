@@ -382,5 +382,94 @@ Trainable params: 4.4 M
 Non-trainable params: 0                                                                                                                                                                                               
 Total params: 4.4 M                                                                                                                                                                                                   
 Total estimated model params size (MB): 17                                                                                                                                                                            
-Validation Sanity Check ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0/13 -:--:-- 0:00:00
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 0/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:19 loss: 1.94e+03  early_stopping: 0/5 2036.78601
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 1/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:22 loss: 1.86e+03  early_stopping: 0/5 2030.18481
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 2/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:20 loss: 1.79e+03  early_stopping: 0/5 2016.71643
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 3/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 1.7e+03  early_stopping: 0/5 2008.26001
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 4/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 1.62e+03  early_stopping: 0/5 1993.02002
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 5/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 1.52e+03  early_stopping: 0/5 1979.84839
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 6/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:20 loss: 1.43e+03  early_stopping: 0/5 1971.93323
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 7/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 1.32e+03  early_stopping: 0/5 1956.12549
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 8/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:20 loss: 1.23e+03  early_stopping: 0/5 1952.79724
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 9/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 1.14e+03  early_stopping: 0/5 1943.24829
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 10/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 1.05e+03  early_stopping: 0/5 1934.16309
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 11/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:20 loss: 975  early_stopping: 0/5 1925.65979
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 12/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:22 loss: 919  early_stopping: 0/5 1916.17700
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 13/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 865  early_stopping: 0/5 1911.95837
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 14/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 796  early_stopping: 0/5 1900.35925
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 15/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 745  early_stopping: 1/5 1900.35925
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 16/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:20 loss: 705  early_stopping: 0/5 1895.72766
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 17/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:22 loss: 683  early_stopping: 0/5 1891.54480
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 18/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 636  early_stopping: 1/5 1891.54480
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 19/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 607  early_stopping: 2/5 1891.54480
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 20/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:22 loss: 577  early_stopping: 3/5 1891.54480
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 21/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 548  early_stopping: 0/5 1889.50232
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 22/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 524  early_stopping: 0/5 1880.25671
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 23/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:20 loss: 494  early_stopping: 1/5 1880.25671
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 24/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 480  early_stopping: 2/5 1880.25671
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 25/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 469  early_stopping: 3/5 1880.25671
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 26/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 444  early_stopping: 0/5 1870.65674
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 27/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 442  early_stopping: 0/5 1850.01819
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 28/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 425  early_stopping: 1/5 1850.01819
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 29/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 410  early_stopping: 0/5 1849.98108
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 30/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:22 loss: 399  early_stopping: 1/5 1849.98108
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 31/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:22 loss: 394  early_stopping: 2/5 1849.98108
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 32/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 379  early_stopping: 3/5 1849.98108
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 33/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:19 loss: 359  early_stopping: 4/5 1849.98108
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 34/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:22 loss: 365  early_stopping: 0/5 1843.54395
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 35/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:20 loss: 352  early_stopping: 1/5 1843.54395
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 36/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 342  early_stopping: 2/5 1843.54395
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 37/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:22 loss: 328  early_stopping: 3/5 1843.54395
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 38/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:21 loss: 325  early_stopping: 4/5 1843.54395
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 39/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116/116 0:00:00 0:04:20 loss: 320  early_stopping: 5/5 1843.54395
+stage 40/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0/116 -:--:-- 0:00:00  early_stopping: 5/5 1843.54395Trainer was signaled to stop but the required `min_epochs=100` or `min_steps=None` has not been met. Training will continue...
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 40/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:04 loss: 306  early_stopping: 0/5 1837.04565
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 41/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:05 loss: 301  early_stopping: 0/5 1836.88599
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 42/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:05 loss: 299  early_stopping: 1/5 1836.88599
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 43/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:05 loss: 292  early_stopping: 2/5 1836.88599
+stage 44/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1205/116 0:00:00 0:09:03 loss: 297  early_stopping: 2/5 1836.88599
 ```
