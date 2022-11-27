@@ -226,5 +226,115 @@ stage 23/∞ ━━━━━━━━━━━━━━━━━━━━━━�
 stage 24/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:12 val_accuracy: 0.79620  early_stopping: 0/10 0.79620
 stage 25/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:11 val_accuracy: 0.80455  early_stopping: 0/10 0.80455
 stage 26/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:12 val_accuracy: 0.81090  early_stopping: 0/10 0.81090
-stage 27/∞ ━━━━━━━━━━━━━━━━━━━━━━━╺━━━━━━━━━━━━━━━━ 4296/7366 0:02:01 0:02:53 val_accuracy: 0.81090  early_stopping: 0/10 0.81090
+stage 27/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.81196  early_stopping: 0/10 0.81196
+stage 28/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:14 val_accuracy: 0.81924  early_stopping: 0/10 0.81924
+stage 29/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.82407  early_stopping: 0/10 0.82407
+stage 30/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.82768  early_stopping: 0/10 0.82768
+stage 31/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.83192  early_stopping: 0/10 0.83192
+stage 32/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:12 val_accuracy: 0.83544  early_stopping: 0/10 0.83544
+stage 33/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:14 val_accuracy: 0.83322  early_stopping: 1/10 0.83544
+stage 34/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:17 val_accuracy: 0.83955  early_stopping: 0/10 0.83955
+stage 35/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.84204  early_stopping: 0/10 0.84204
+stage 36/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:12 val_accuracy: 0.84176  early_stopping: 1/10 0.84204
+stage 37/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:15 val_accuracy: 0.84792  early_stopping: 0/10 0.84792
+stage 38/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:12 val_accuracy: 0.84724  early_stopping: 1/10 0.84792
+stage 39/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.85023  early_stopping: 0/10 0.85023
+stage 40/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:11 val_accuracy: 0.85044  early_stopping: 0/10 0.85044
+stage 41/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:12 val_accuracy: 0.85368  early_stopping: 0/10 0.85368
+stage 42/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.85340  early_stopping: 1/10 0.85368
+stage 43/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:12 val_accuracy: 0.85552  early_stopping: 0/10 0.85552
+stage 44/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.85655  early_stopping: 0/10 0.85655
+stage 45/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:12 val_accuracy: 0.85480  early_stopping: 1/10 0.85655
+stage 46/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:15 val_accuracy: 0.85879  early_stopping: 0/10 0.85879
+stage 47/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:15 val_accuracy: 0.85789  early_stopping: 1/10 0.85879
+stage 48/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:14 val_accuracy: 0.85935  early_stopping: 0/10 0.85935
+stage 49/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:14 val_accuracy: 0.85873  early_stopping: 1/10 0.85935
+stage 50/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.85807  early_stopping: 2/10 0.85935
+stage 51/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:11 val_accuracy: 0.86072  early_stopping: 0/10 0.86072
+stage 52/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:17 val_accuracy: 0.86059  early_stopping: 1/10 0.86072
+stage 53/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.85882  early_stopping: 2/10 0.86072
+stage 54/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.86137  early_stopping: 0/10 0.86137
+stage 55/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:12 val_accuracy: 0.86421  early_stopping: 0/10 0.86421
+stage 56/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:12 val_accuracy: 0.86433  early_stopping: 0/10 0.86433
+stage 57/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:15 val_accuracy: 0.86424  early_stopping: 1/10 0.86433
+stage 58/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:12 val_accuracy: 0.86430  early_stopping: 2/10 0.86433
+stage 59/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:14 val_accuracy: 0.86692  early_stopping: 0/10 0.86692
+stage 60/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:10 val_accuracy: 0.86449  early_stopping: 1/10 0.86692
+stage 61/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:14 val_accuracy: 0.86782  early_stopping: 0/10 0.86782
+stage 62/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:14 val_accuracy: 0.86561  early_stopping: 1/10 0.86782
+stage 63/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:16 val_accuracy: 0.86822  early_stopping: 0/10 0.86822
+stage 64/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.86869  early_stopping: 0/10 0.86869
+stage 65/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:14 val_accuracy: 0.86648  early_stopping: 1/10 0.86869
+stage 66/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.86564  early_stopping: 2/10 0.86869
+stage 67/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.86975  early_stopping: 0/10 0.86975
+stage 68/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:11 val_accuracy: 0.86869  early_stopping: 1/10 0.86975
+stage 69/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:12 val_accuracy: 0.86966  early_stopping: 2/10 0.86975
+stage 70/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:14 val_accuracy: 0.86947  early_stopping: 3/10 0.86975
+stage 71/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:11 val_accuracy: 0.87208  early_stopping: 0/10 0.87208
+stage 72/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.87215  early_stopping: 0/10 0.87215
+stage 73/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.87047  early_stopping: 1/10 0.87215
+stage 74/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.87224  early_stopping: 0/10 0.87224
+stage 75/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:15 val_accuracy: 0.87177  early_stopping: 1/10 0.87224
+stage 76/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.86919  early_stopping: 2/10 0.87224
+stage 77/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.86763  early_stopping: 3/10 0.87224
+stage 78/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:12 val_accuracy: 0.87162  early_stopping: 4/10 0.87224
+stage 79/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:14 val_accuracy: 0.87308  early_stopping: 0/10 0.87308
+stage 80/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:12 val_accuracy: 0.87099  early_stopping: 1/10 0.87308
+stage 81/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:14 val_accuracy: 0.86987  early_stopping: 2/10 0.87308
+stage 82/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:12 val_accuracy: 0.87043  early_stopping: 3/10 0.87308
+stage 83/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:12 val_accuracy: 0.87386  early_stopping: 0/10 0.87386
+stage 84/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:14 val_accuracy: 0.87520  early_stopping: 0/10 0.87520
+stage 85/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.87423  early_stopping: 1/10 0.87520
+stage 86/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:12 val_accuracy: 0.87426  early_stopping: 2/10 0.87520
+stage 87/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.87289  early_stopping: 3/10 0.87520
+stage 88/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:11 val_accuracy: 0.87193  early_stopping: 4/10 0.87520
+stage 89/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:14 val_accuracy: 0.87345  early_stopping: 5/10 0.87520
+stage 90/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:11 val_accuracy: 0.87196  early_stopping: 6/10 0.87520
+stage 91/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.87370  early_stopping: 7/10 0.87520
+stage 92/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:14 val_accuracy: 0.87286  early_stopping: 8/10 0.87520
+stage 93/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.87302  early_stopping: 9/10 0.87520
+stage 94/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7366/7366 0:00:00 0:05:13 val_accuracy: 0.87314  early_stopping: 10/10 0.87520
+Moving best model Juristische_Konsilien_Tuebingen+256_84.mlmodel (0.875198483467102) to Juristische_Konsilien_Tuebingen+256_best.mlmodel
+
+real    500m7.467s
+user    8686m2.071s
+sys     4967m2.416s
+
+ls -lt *.mlmodel
+-rw-r--r-- 1 stweil stweil 60806268 Nov 27 04:14 Juristische_Konsilien_Tuebingen+256_best.mlmodel
+-rw-r--r-- 1 stweil stweil 60807382 Nov 27 04:14 Juristische_Konsilien_Tuebingen+256_94.mlmodel
+-rw-r--r-- 1 stweil stweil 60807270 Nov 27 04:09 Juristische_Konsilien_Tuebingen+256_93.mlmodel
+-rw-r--r-- 1 stweil stweil 60807158 Nov 27 04:04 Juristische_Konsilien_Tuebingen+256_92.mlmodel
+-rw-r--r-- 1 stweil stweil 60807046 Nov 27 03:59 Juristische_Konsilien_Tuebingen+256_91.mlmodel
+-rw-r--r-- 1 stweil stweil 60806934 Nov 27 03:53 Juristische_Konsilien_Tuebingen+256_90.mlmodel
+-rw-r--r-- 1 stweil stweil 60806822 Nov 27 03:48 Juristische_Konsilien_Tuebingen+256_89.mlmodel
+-rw-r--r-- 1 stweil stweil 60806713 Nov 27 03:43 Juristische_Konsilien_Tuebingen+256_88.mlmodel
+-rw-r--r-- 1 stweil stweil 60806601 Nov 27 03:38 Juristische_Konsilien_Tuebingen+256_87.mlmodel
+-rw-r--r-- 1 stweil stweil 60806492 Nov 27 03:32 Juristische_Konsilien_Tuebingen+256_86.mlmodel
+-rw-r--r-- 1 stweil stweil 60806380 Nov 27 03:27 Juristische_Konsilien_Tuebingen+256_85.mlmodel
+-rw-r--r-- 1 stweil stweil 60806268 Nov 27 03:22 Juristische_Konsilien_Tuebingen+256_84.mlmodel
+-rw-r--r-- 1 stweil stweil 60806159 Nov 27 03:17 Juristische_Konsilien_Tuebingen+256_83.mlmodel
+-rw-r--r-- 1 stweil stweil 60806047 Nov 27 03:11 Juristische_Konsilien_Tuebingen+256_82.mlmodel
+-rw-r--r-- 1 stweil stweil 60805935 Nov 27 03:06 Juristische_Konsilien_Tuebingen+256_81.mlmodel
+-rw-r--r-- 1 stweil stweil 60805823 Nov 27 03:01 Juristische_Konsilien_Tuebingen+256_80.mlmodel
+-rw-r--r-- 1 stweil stweil 60805711 Nov 27 02:56 Juristische_Konsilien_Tuebingen+256_79.mlmodel
+-rw-r--r-- 1 stweil stweil 60805599 Nov 27 02:50 Juristische_Konsilien_Tuebingen+256_78.mlmodel
+-rw-r--r-- 1 stweil stweil 60805487 Nov 27 02:45 Juristische_Konsilien_Tuebingen+256_77.mlmodel
+-rw-r--r-- 1 stweil stweil 60805375 Nov 27 02:40 Juristische_Konsilien_Tuebingen+256_76.mlmodel
+-rw-r--r-- 1 stweil stweil 60805263 Nov 27 02:34 Juristische_Konsilien_Tuebingen+256_75.mlmodel
+-rw-r--r-- 1 stweil stweil 60805151 Nov 27 02:29 Juristische_Konsilien_Tuebingen+256_74.mlmodel
+[...]
+-rw-r--r-- 1 stweil stweil 60798244 Nov 26 21:03 Juristische_Konsilien_Tuebingen+256_12.mlmodel
+-rw-r--r-- 1 stweil stweil 60798134 Nov 26 20:58 Juristische_Konsilien_Tuebingen+256_11.mlmodel
+-rw-r--r-- 1 stweil stweil 60798024 Nov 26 20:53 Juristische_Konsilien_Tuebingen+256_10.mlmodel
+-rw-r--r-- 1 stweil stweil 60797914 Nov 26 20:48 Juristische_Konsilien_Tuebingen+256_9.mlmodel
+-rw-r--r-- 1 stweil stweil 60797803 Nov 26 20:42 Juristische_Konsilien_Tuebingen+256_8.mlmodel
+-rw-r--r-- 1 stweil stweil 60797690 Nov 26 20:37 Juristische_Konsilien_Tuebingen+256_7.mlmodel
+-rw-r--r-- 1 stweil stweil 60797580 Nov 26 20:32 Juristische_Konsilien_Tuebingen+256_6.mlmodel
+-rw-r--r-- 1 stweil stweil 60797470 Nov 26 20:27 Juristische_Konsilien_Tuebingen+256_5.mlmodel
+-rw-r--r-- 1 stweil stweil 60797360 Nov 26 20:21 Juristische_Konsilien_Tuebingen+256_4.mlmodel
+-rw-r--r-- 1 stweil stweil 60797250 Nov 26 20:16 Juristische_Konsilien_Tuebingen+256_3.mlmodel
+-rw-r--r-- 1 stweil stweil 60797134 Nov 26 20:11 Juristische_Konsilien_Tuebingen+256_2.mlmodel
+-rw-r--r-- 1 stweil stweil 60797018 Nov 26 20:06 Juristische_Konsilien_Tuebingen+256_1.mlmodel
+-rw-r--r-- 1 stweil stweil 60796903 Nov 26 20:00 Juristische_Konsilien_Tuebingen+256_0.mlmodel
 ```
