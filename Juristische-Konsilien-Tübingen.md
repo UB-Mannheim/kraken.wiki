@@ -338,3 +338,49 @@ ls -lt *.mlmodel
 -rw-r--r-- 1 stweil stweil 60797018 Nov 26 20:06 Juristische_Konsilien_Tuebingen+256_1.mlmodel
 -rw-r--r-- 1 stweil stweil 60796903 Nov 26 20:00 Juristische_Konsilien_Tuebingen+256_0.mlmodel
 ```
+
+### Pretrain
+
+```
+(venv3.9_20221126) stweil@ocr-01:~/src/gitlab/scripta/escriptorium/Juristische_Konsilien_Tuebingen/Transkribus_Exporte$ time nice ketos pretrain -f page -t list.train -e list.eval -o pretrain -d cuda:0 --workers 24Torch version 1.14.0.dev20221125+cu117 has not been tested with coremltools. You may run into unexpected errors. Torch 1.12.1 is the most recent version that has been tested.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+IPU available: False, using: 0 IPUs
+HPU available: False, using: 0 HPUs
+`Trainer(val_check_interval=1.0)` was configured so validation will run at the end of the training epoch..
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Adjusting learning rate of group 0 to 1.0000e-06.
+┏━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┓
+┃    ┃ Name                   ┃ Type                     ┃ Params ┃
+┡━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━┩
+│ 0  │ net                    │ MultiParamSequential     │  4.0 M │
+│ 1  │ net.C_0                │ ActConv2D                │  1.3 K │
+│ 2  │ net.Do_1               │ Dropout                  │      0 │
+│ 3  │ net.Mp_2               │ MaxPool                  │      0 │
+│ 4  │ net.C_3                │ ActConv2D                │ 40.0 K │
+│ 5  │ net.Do_4               │ Dropout                  │      0 │
+│ 6  │ net.Mp_5               │ MaxPool                  │      0 │
+│ 7  │ net.C_6                │ ActConv2D                │ 55.4 K │
+│ 8  │ net.Do_7               │ Dropout                  │      0 │
+│ 9  │ net.Mp_8               │ MaxPool                  │      0 │
+│ 10 │ net.C_9                │ ActConv2D                │  110 K │
+│ 11 │ net.Do_10              │ Dropout                  │      0 │
+│ 12 │ net.S_11               │ Reshape                  │      0 │
+│ 13 │ net.L_12               │ TransposedSummarizingRNN │  1.9 M │
+│ 14 │ net.Do_13              │ Dropout                  │      0 │
+│ 15 │ net.L_14               │ TransposedSummarizingRNN │  963 K │
+│ 16 │ net.Do_15              │ Dropout                  │      0 │
+│ 17 │ net.L_16               │ TransposedSummarizingRNN │  963 K │
+│ 18 │ net.Do_17              │ Dropout                  │      0 │
+│ 19 │ features               │ MultiParamSequential     │  207 K │
+│ 20 │ wav2vec2mask           │ Wav2Vec2Mask             │  388 K │
+│ 21 │ wav2vec2mask.mask_emb  │ Embedding                │  3.8 K │
+│ 22 │ wav2vec2mask.project_q │ Linear                   │  384 K │
+│ 23 │ encoder                │ MultiParamSequential     │  3.8 M │
+└────┴────────────────────────┴──────────────────────────┴────────┘
+Trainable params: 4.4 M                                                                                                                                                                                               
+Non-trainable params: 0                                                                                                                                                                                               
+Total params: 4.4 M                                                                                                                                                                                                   
+Total estimated model params size (MB): 17                                                                                                                                                                            
+Validation Sanity Check ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0/13 -:--:-- 0:00:00
+```
