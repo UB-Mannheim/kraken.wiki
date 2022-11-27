@@ -339,7 +339,8 @@ ls -lt *.mlmodel
 -rw-r--r-- 1 stweil stweil 60796903 Nov 26 20:00 Juristische_Konsilien_Tuebingen+256_0.mlmodel
 ```
 
-### Pretrain
+### 2022-11-27
+#### Pretrain
 
 ```
 (venv3.9_20221126) stweil@ocr-01:~/src/gitlab/scripta/escriptorium/Juristische_Konsilien_Tuebingen/Transkribus_Exporte$ time nice ketos pretrain -f page -t list.train -e list.eval -o pretrain -d cuda:0 --workers 24Torch version 1.14.0.dev20221125+cu117 has not been tested with coremltools. You may run into unexpected errors. Torch 1.12.1 is the most recent version that has been tested.
@@ -471,5 +472,8 @@ Adjusting learning rate of group 0 to 1.0000e-06.
 stage 42/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:05 loss: 299  early_stopping: 1/5 1836.88599
 Adjusting learning rate of group 0 to 1.0000e-06.
 stage 43/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:05 loss: 292  early_stopping: 2/5 1836.88599
-stage 44/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1205/116 0:00:00 0:09:03 loss: 297  early_stopping: 2/5 1836.88599
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 44/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:03 loss: 279  early_stopping: 3/5 1836.88599
+stage 45/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 184/116 0:00:00 0:09:04 loss: 272  early_stopping: 3/5 1836.88599
+Validation ━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1/13    -:--:-- 0:00:26                                          
 ```
