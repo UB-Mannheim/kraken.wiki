@@ -474,6 +474,222 @@ Adjusting learning rate of group 0 to 1.0000e-06.
 stage 43/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:05 loss: 292  early_stopping: 2/5 1836.88599
 Adjusting learning rate of group 0 to 1.0000e-06.
 stage 44/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:03 loss: 279  early_stopping: 3/5 1836.88599
-stage 45/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 184/116 0:00:00 0:09:04 loss: 272  early_stopping: 3/5 1836.88599
-Validation ━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1/13    -:--:-- 0:00:26                                          
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 45/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:04 loss: 279  early_stopping: 0/5 1834.09973
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 46/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:04 loss: 272  early_stopping: 0/5 1828.76099
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 47/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:04 loss: 266  early_stopping: 0/5 1824.72766
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 48/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:14 loss: 255  early_stopping: 1/5 1824.72766
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 49/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:03 loss: 255  early_stopping: 2/5 1824.72766
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 50/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:03 loss: 256  early_stopping: 3/5 1824.72766
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 51/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:02 loss: 250  early_stopping: 4/5 1824.72766
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 52/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:04 loss: 241  early_stopping: 0/5 1821.01440
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 53/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:06 loss: 236  early_stopping: 1/5 1821.01440
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 54/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:05 loss: 236  early_stopping: 2/5 1821.01440
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 55/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:03 loss: 229  early_stopping: 3/5 1821.01440
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 56/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:05 loss: 223  early_stopping: 4/5 1821.01440
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 57/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:05 loss: 225  early_stopping: 5/5 1821.01440
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 58/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:06 loss: 218  early_stopping: 6/5 1821.01440
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 59/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:06 loss: 216  early_stopping: 7/5 1821.01440
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 60/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:07 loss: 210  early_stopping: 8/5 1821.01440
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 61/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:06 loss: 208  early_stopping: 9/5 1821.01440
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 62/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:06 loss: 206  early_stopping: 10/5 1821.01440
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 63/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:09 loss: 202  early_stopping: 11/5 1821.01440
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 64/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:05 loss: 198  early_stopping: 12/5 1821.01440
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 65/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:08 loss: 205  early_stopping: 13/5 1821.01440
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 66/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:06 loss: 193  early_stopping: 14/5 1821.01440
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 67/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:07 loss: 192  early_stopping: 15/5 1821.01440
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 68/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:06 loss: 197  early_stopping: 0/5 1819.53687
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 69/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:07 loss: 188  early_stopping: 1/5 1819.53687
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 70/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:04 loss: 183  early_stopping: 2/5 1819.53687
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 71/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:06 loss: 186  early_stopping: 3/5 1819.53687
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 72/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:07 loss: 182  early_stopping: 0/5 1809.54614
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 73/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:10 loss: 177  early_stopping: 1/5 1809.54614
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 74/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:07 loss: 178  early_stopping: 2/5 1809.54614
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 75/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:08 loss: 168  early_stopping: 3/5 1809.54614
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 76/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:07 loss: 166  early_stopping: 4/5 1809.54614
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 77/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:09 loss: 172  early_stopping: 5/5 1809.54614
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 78/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:05 loss: 163  early_stopping: 6/5 1809.54614
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 79/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:05 loss: 164  early_stopping: 7/5 1809.54614
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 80/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:08 loss: 164  early_stopping: 8/5 1809.54614
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 81/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:09 loss: 161  early_stopping: 9/5 1809.54614
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 82/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:06 loss: 158  early_stopping: 10/5 1809.54614
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 83/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:07 loss: 161  early_stopping: 0/5 1809.19214
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 84/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:06 loss: 153  early_stopping: 1/5 1809.19214
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 85/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:07 loss: 153  early_stopping: 0/5 1801.30469
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 86/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:06 loss: 156  early_stopping: 1/5 1801.30469
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 87/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:05 loss: 151  early_stopping: 2/5 1801.30469
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 88/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:08 loss: 154  early_stopping: 3/5 1801.30469
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 89/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:06 loss: 152  early_stopping: 0/5 1790.89856
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 90/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:07 loss: 150  early_stopping: 1/5 1790.89856
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 91/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:06 loss: 147  early_stopping: 2/5 1790.89856
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 92/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:05 loss: 145  early_stopping: 3/5 1790.89856
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 93/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:07 loss: 141  early_stopping: 4/5 1790.89856
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 94/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:08 loss: 148  early_stopping: 5/5 1790.89856
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 95/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:07 loss: 143  early_stopping: 6/5 1790.89856
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 96/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:08 loss: 144  early_stopping: 7/5 1790.89856
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 97/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:10 loss: 144  early_stopping: 8/5 1790.89856
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 98/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:06 loss: 138  early_stopping: 9/5 1790.89856
+Adjusting learning rate of group 0 to 1.0000e-06.
+stage 99/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1442/116 0:00:00 0:09:05 loss: 135  early_stopping: 0/5 1787.32471
+Moving best model pretrain_0.mlmodel (0.0) to pretrain_best.mlmodel
+
+real    5874m38.127s
+user    65817m47.515s
+sys     44613m53.079s
+
+(venv3.9_20221126) stweil@ocr-01:~/src/gitlab/scripta/escriptorium/Juristische_Konsilien_Tuebingen/Transkribus_Exporte$ ls -lt pretrain_*
+-rw-r--r-- 1 stweil stweil 17511996 Dec  1 09:59 pretrain_best.mlmodel
+-rw-r--r-- 1 stweil stweil 17817375 Dec  1 09:59 pretrain_99.mlmodel
+-rw-r--r-- 1 stweil stweil 17812116 Dec  1 08:23 pretrain_98.mlmodel
+-rw-r--r-- 1 stweil stweil 17806866 Dec  1 06:48 pretrain_97.mlmodel
+-rw-r--r-- 1 stweil stweil 17801607 Dec  1 05:13 pretrain_96.mlmodel
+-rw-r--r-- 1 stweil stweil 17796546 Dec  1 03:37 pretrain_95.mlmodel
+-rw-r--r-- 1 stweil stweil 17791506 Dec  1 02:02 pretrain_94.mlmodel
+-rw-r--r-- 1 stweil stweil 17786463 Dec  1 00:27 pretrain_93.mlmodel
+-rw-r--r-- 1 stweil stweil 17781420 Nov 30 22:52 pretrain_92.mlmodel
+-rw-r--r-- 1 stweil stweil 17776376 Nov 30 21:17 pretrain_91.mlmodel
+-rw-r--r-- 1 stweil stweil 17771320 Nov 30 19:42 pretrain_90.mlmodel
+-rw-r--r-- 1 stweil stweil 17766284 Nov 30 18:07 pretrain_89.mlmodel
+-rw-r--r-- 1 stweil stweil 17761246 Nov 30 16:32 pretrain_88.mlmodel
+-rw-r--r-- 1 stweil stweil 17756190 Nov 30 14:57 pretrain_87.mlmodel
+-rw-r--r-- 1 stweil stweil 17751176 Nov 30 13:22 pretrain_86.mlmodel
+-rw-r--r-- 1 stweil stweil 17746142 Nov 30 11:47 pretrain_85.mlmodel
+-rw-r--r-- 1 stweil stweil 17741095 Nov 30 10:12 pretrain_84.mlmodel
+-rw-r--r-- 1 stweil stweil 17736040 Nov 30 08:36 pretrain_83.mlmodel
+-rw-r--r-- 1 stweil stweil 17730995 Nov 30 07:01 pretrain_82.mlmodel
+-rw-r--r-- 1 stweil stweil 17725925 Nov 30 05:26 pretrain_81.mlmodel
+-rw-r--r-- 1 stweil stweil 17720860 Nov 30 03:51 pretrain_80.mlmodel
+-rw-r--r-- 1 stweil stweil 17715847 Nov 30 02:16 pretrain_79.mlmodel
+-rw-r--r-- 1 stweil stweil 17710802 Nov 30 00:41 pretrain_78.mlmodel
+-rw-r--r-- 1 stweil stweil 17705731 Nov 29 23:06 pretrain_77.mlmodel
+-rw-r--r-- 1 stweil stweil 17700672 Nov 29 21:31 pretrain_76.mlmodel
+-rw-r--r-- 1 stweil stweil 17695646 Nov 29 19:56 pretrain_75.mlmodel
+-rw-r--r-- 1 stweil stweil 17690595 Nov 29 18:20 pretrain_74.mlmodel
+-rw-r--r-- 1 stweil stweil 17685521 Nov 29 16:45 pretrain_73.mlmodel
+-rw-r--r-- 1 stweil stweil 17680460 Nov 29 15:10 pretrain_72.mlmodel
+-rw-r--r-- 1 stweil stweil 17675403 Nov 29 13:35 pretrain_71.mlmodel
+-rw-r--r-- 1 stweil stweil 17670345 Nov 29 12:00 pretrain_70.mlmodel
+-rw-r--r-- 1 stweil stweil 17665302 Nov 29 10:25 pretrain_69.mlmodel
+-rw-r--r-- 1 stweil stweil 17660278 Nov 29 08:51 pretrain_68.mlmodel
+-rw-r--r-- 1 stweil stweil 17655222 Nov 29 07:15 pretrain_67.mlmodel
+-rw-r--r-- 1 stweil stweil 17650169 Nov 29 05:40 pretrain_66.mlmodel
+-rw-r--r-- 1 stweil stweil 17645115 Nov 29 04:06 pretrain_65.mlmodel
+-rw-r--r-- 1 stweil stweil 17640097 Nov 29 02:31 pretrain_64.mlmodel
+-rw-r--r-- 1 stweil stweil 17635043 Nov 29 00:56 pretrain_63.mlmodel
+-rw-r--r-- 1 stweil stweil 17629991 Nov 28 23:21 pretrain_62.mlmodel
+-rw-r--r-- 1 stweil stweil 17624930 Nov 28 21:46 pretrain_61.mlmodel
+-rw-r--r-- 1 stweil stweil 17619873 Nov 28 20:11 pretrain_60.mlmodel
+-rw-r--r-- 1 stweil stweil 17614826 Nov 28 18:35 pretrain_59.mlmodel
+-rw-r--r-- 1 stweil stweil 17609783 Nov 28 17:00 pretrain_58.mlmodel
+-rw-r--r-- 1 stweil stweil 17604733 Nov 28 15:25 pretrain_57.mlmodel
+-rw-r--r-- 1 stweil stweil 17599661 Nov 28 13:50 pretrain_56.mlmodel
+-rw-r--r-- 1 stweil stweil 17594602 Nov 28 12:15 pretrain_55.mlmodel
+-rw-r--r-- 1 stweil stweil 17589549 Nov 28 10:40 pretrain_54.mlmodel
+-rw-r--r-- 1 stweil stweil 17584507 Nov 28 09:05 pretrain_53.mlmodel
+-rw-r--r-- 1 stweil stweil 17579467 Nov 28 07:31 pretrain_52.mlmodel
+-rw-r--r-- 1 stweil stweil 17574479 Nov 28 05:56 pretrain_51.mlmodel
+-rw-r--r-- 1 stweil stweil 17569448 Nov 28 04:21 pretrain_50.mlmodel
+-rw-r--r-- 1 stweil stweil 17564370 Nov 28 02:47 pretrain_49.mlmodel
+-rw-r--r-- 1 stweil stweil 17559305 Nov 28 01:12 pretrain_48.mlmodel
+-rw-r--r-- 1 stweil stweil 17554260 Nov 27 23:37 pretrain_47.mlmodel
+-rw-r--r-- 1 stweil stweil 17549216 Nov 27 22:03 pretrain_46.mlmodel
+-rw-r--r-- 1 stweil stweil 17544162 Nov 27 20:28 pretrain_45.mlmodel
+-rw-r--r-- 1 stweil stweil 17539082 Nov 27 18:54 pretrain_44.mlmodel
+-rw-r--r-- 1 stweil stweil 17534069 Nov 27 17:19 pretrain_43.mlmodel
+-rw-r--r-- 1 stweil stweil 17529009 Nov 27 15:44 pretrain_42.mlmodel
+-rw-r--r-- 1 stweil stweil 17523973 Nov 27 14:10 pretrain_41.mlmodel
+-rw-r--r-- 1 stweil stweil 17518940 Nov 27 12:35 pretrain_40.mlmodel
+-rw-r--r-- 1 stweil stweil 17513890 Nov 27 11:00 pretrain_39.mlmodel
+-rw-r--r-- 1 stweil stweil 17513842 Nov 27 10:56 pretrain_38.mlmodel
+-rw-r--r-- 1 stweil stweil 17513794 Nov 27 10:52 pretrain_37.mlmodel
+-rw-r--r-- 1 stweil stweil 17513744 Nov 27 10:47 pretrain_36.mlmodel
+-rw-r--r-- 1 stweil stweil 17513694 Nov 27 10:43 pretrain_35.mlmodel
+-rw-r--r-- 1 stweil stweil 17513647 Nov 27 10:39 pretrain_34.mlmodel
+-rw-r--r-- 1 stweil stweil 17513600 Nov 27 10:34 pretrain_33.mlmodel
+-rw-r--r-- 1 stweil stweil 17513551 Nov 27 10:30 pretrain_32.mlmodel
+-rw-r--r-- 1 stweil stweil 17513501 Nov 27 10:26 pretrain_31.mlmodel
+-rw-r--r-- 1 stweil stweil 17513452 Nov 27 10:21 pretrain_30.mlmodel
+-rw-r--r-- 1 stweil stweil 17513403 Nov 27 10:17 pretrain_29.mlmodel
+-rw-r--r-- 1 stweil stweil 17513353 Nov 27 10:12 pretrain_28.mlmodel
+-rw-r--r-- 1 stweil stweil 17513308 Nov 27 10:08 pretrain_27.mlmodel
+-rw-r--r-- 1 stweil stweil 17513258 Nov 27 10:04 pretrain_26.mlmodel
+-rw-r--r-- 1 stweil stweil 17513210 Nov 27 09:59 pretrain_25.mlmodel
+-rw-r--r-- 1 stweil stweil 17513160 Nov 27 09:55 pretrain_24.mlmodel
+-rw-r--r-- 1 stweil stweil 17513110 Nov 27 09:51 pretrain_23.mlmodel
+-rw-r--r-- 1 stweil stweil 17513060 Nov 27 09:46 pretrain_22.mlmodel
+-rw-r--r-- 1 stweil stweil 17513010 Nov 27 09:42 pretrain_21.mlmodel
+-rw-r--r-- 1 stweil stweil 17512960 Nov 27 09:38 pretrain_20.mlmodel
+-rw-r--r-- 1 stweil stweil 17512914 Nov 27 09:33 pretrain_19.mlmodel
+-rw-r--r-- 1 stweil stweil 17512865 Nov 27 09:29 pretrain_18.mlmodel
+-rw-r--r-- 1 stweil stweil 17512816 Nov 27 09:24 pretrain_17.mlmodel
+-rw-r--r-- 1 stweil stweil 17512766 Nov 27 09:20 pretrain_16.mlmodel
+-rw-r--r-- 1 stweil stweil 17512716 Nov 27 09:16 pretrain_15.mlmodel
+-rw-r--r-- 1 stweil stweil 17512668 Nov 27 09:11 pretrain_14.mlmodel
+-rw-r--r-- 1 stweil stweil 17512618 Nov 27 09:07 pretrain_13.mlmodel
+-rw-r--r-- 1 stweil stweil 17512568 Nov 27 09:03 pretrain_12.mlmodel
+-rw-r--r-- 1 stweil stweil 17512519 Nov 27 08:58 pretrain_11.mlmodel
+-rw-r--r-- 1 stweil stweil 17512469 Nov 27 08:54 pretrain_10.mlmodel
+-rw-r--r-- 1 stweil stweil 17512422 Nov 27 08:49 pretrain_9.mlmodel
+-rw-r--r-- 1 stweil stweil 17512372 Nov 27 08:45 pretrain_8.mlmodel
+-rw-r--r-- 1 stweil stweil 17512324 Nov 27 08:41 pretrain_7.mlmodel
+-rw-r--r-- 1 stweil stweil 17512278 Nov 27 08:36 pretrain_6.mlmodel
+-rw-r--r-- 1 stweil stweil 17512230 Nov 27 08:32 pretrain_5.mlmodel
+-rw-r--r-- 1 stweil stweil 17512183 Nov 27 08:28 pretrain_4.mlmodel
+-rw-r--r-- 1 stweil stweil 17512137 Nov 27 08:23 pretrain_3.mlmodel
+-rw-r--r-- 1 stweil stweil 17512090 Nov 27 08:19 pretrain_2.mlmodel
+-rw-r--r-- 1 stweil stweil 17512042 Nov 27 08:15 pretrain_1.mlmodel
+-rw-r--r-- 1 stweil stweil 17511996 Nov 27 08:10 pretrain_0.mlmodel
 ```
