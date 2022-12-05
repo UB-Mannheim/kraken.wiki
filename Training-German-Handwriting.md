@@ -37,10 +37,14 @@ ls digitue/*/*xml >> list.train
 shuf < list.train | shuf >list1.train
 ```
 
+## Training with small dataset (Konzilsprotokolle)
+
 ```
 ketos train -d cuda:0 --workers 4 -f xml Handschriften/gt/215383/german_konzilsprotokolle/data/Greifswald_Alvermann/Copy_of_*/0*.xml
 ```
 about 24 min / epoch
+
+## Pretraining with large dataset
 
 ```
 (venv3.9) stweil@ocr-02:~/src/github/mittagessen/kraken/Handschriften$ ketos pretrain -d cuda:0 -f page -t list.shuf.train -o pretrain/german_handwriting
@@ -84,6 +88,8 @@ Total params: 4.4 M
 Total estimated model params size (MB): 17                                                                                                                                                                            
 Validation Sanity Check ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0/66 -:--:-- 0:00:00   
 ```
+
+## Training with large dataset
 
 ```
 ketos train -d cuda:0 -f xml -i /home/stweil/.config/kraken/digitue_best.mlmodel -t list.shuf.train -o 202211261525/german_handwriting --resize add -r 0.0001
