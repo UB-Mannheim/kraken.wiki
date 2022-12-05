@@ -2,6 +2,8 @@
 
 ## Ground Truth
 
+_Konsilien 1659-1665. Tübingen. http://doi.org/10.20345/digitue.23865_
+
 _Tobias Grüning, Gundram Leifert, Johannes Michael, Tobias Strauß, Max Weidemann, Roger Labahn. (2016). read_dataset_german_konzilsprotokolle [Data set]. Zenodo. http://doi.org/10.5281/zenodo.215383_
 
 _Sánchez, Joan Andreu, Romero, Verónica, Toselli, Alejandro H., & Vidal, Enrique. (2016). READ dataset Bozen [Data set]. Zenodo. https://doi.org/10.5281/zenodo.218236_
