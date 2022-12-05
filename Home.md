@@ -1,4 +1,4 @@
-Welcome to the Kraken wiki!
+Welcome to the Kraken wiki of UB Mannheim!
 
 ## Models for use with Kraken
 
