@@ -211,6 +211,16 @@ stage 0/∞ ━━━━━━━━━━━ 48609/48609 6:26:43 •   2.11it/s
 Therefore another try was made using binary data and different arguments for `ketos`. Now the time per epoch was reduced to less than 13 minutes:
 
 ```
+(venv3.9) stweil@ocr-02:~/src/github/mittagessen/kraken/Handschriften$ time ketos compile --format-type xml --files list1.train --workers 8 -o list.arrow
+Extracting lines ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  87% 54011/62100 -:--:-- -:--:--
+Output file written to list.arrow
+
+real    78m59,455s
+user    975m39,725s
+sys     1435m0,902s
+```
+
+```
 (venv3.9) stweil@ocr-02:~/src/github/mittagessen/kraken/Handschriften$ OMP_NUM_THREADS=1 ketos train -d cuda:0 -f binary -i /home/stweil/.config/kraken/digitue_best.mlmodel -o german_handwriting --resize add -r 0.002 --precision 16 --batch-size 4 --warmup 1 --freeze-backbone 1 listist.arrow 
 scikit-learn version 1.2.2 is not supported. Minimum required version: 0.17. Maximum required version: 1.1.2. Disabling scikit-learn conversion API.
 Using 16bit Automatic Mixed Precision (AMP)
