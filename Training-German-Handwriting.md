@@ -261,10 +261,8 @@ LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
 Trainable params: 4.1 M                                                                                                                                                                                     
 Non-trainable params: 0                                                                                                                                                                                     
 Total params: 4.1 M                                                                                                                                                                                         
-Total estimated model params size (MB): 16                                                                                                                                                                  
-stage 0/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸━━━━━━━━━━ 9036/12153 0:09:21 • 0:03:13 16.19it/s  early_stopping: 0/10 -inf
-stage 0/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:27 • 0:00:00 16.86it/s val_accuracy: 0.0 val_word_accuracy: 0.0  early_stopping: 0/10 0.00000
-stage 1/∞ ━━━━━━━━━━━━━━━╸━━━━━━━━━━━━━━━━━━━━━━━━ 4731/12153 0:04:40 • 0:07:17 17.01it/s val_accuracy: 0.0 val_word_accuracy: 0.0  early_stopping: 0/10 0.00000
+Total estimated model params size (MB): 16
+stage 0/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:42 • 0:00:00 16.39it/s val_accuracy: 0.664 val_word_accuracy: 0.252  early_stopping: 0/10 0.66354
 stage 1/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:35 • 0:00:00 15.02it/s val_accuracy: 0.723 val_word_accuracy: 0.371  early_stopping: 0/10 0.72260
 stage 2/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:42 • 0:00:00 16.03it/s val_accuracy: 0.754 val_word_accuracy: 0.429  early_stopping: 0/10 0.75389
 stage 3/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:38 • 0:00:00 15.40it/s val_accuracy: 0.768 val_word_accuracy: 0.47  early_stopping: 0/10 0.76781
@@ -305,7 +303,28 @@ stage 37/∞ ━━━━━━━━━━━━━━━━━━━━━━�
 stage 38/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:05 • 0:00:00 16.57it/s val_accuracy: 0.849 val_word_accuracy: 0.669  early_stopping: 6/10 0.86270
 stage 39/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:09 • 0:00:00 16.65it/s val_accuracy: 0.868 val_word_accuracy: 0.606  early_stopping: 0/10 0.86793
 stage 40/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:05 • 0:00:00 16.34it/s val_accuracy: 0.87 val_word_accuracy: 0.611  early_stopping: 0/10 0.86977
-stage 41/∞ ━━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1304/12153 0:01:18 • 0:11:13 16.12it/s val_accuracy: 0.87 val_word_accuracy: 0.611  early_stopping: 0/10 0.86977
+stage 41/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:15 • 0:00:00 16.60it/s val_accuracy: 0.854 val_word_accuracy: 0.67  early_stopping: 1/10 0.86977
+stage 42/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:07 • 0:00:00 16.27it/s val_accuracy: 0.869 val_word_accuracy: 0.635  early_stopping: 2/10 0.86977
+stage 43/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:06 • 0:00:00 17.22it/s val_accuracy: 0.859 val_word_accuracy: 0.671  early_stopping: 3/10 0.86977
+stage 44/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:10 • 0:00:00 16.87it/s val_accuracy: 0.854 val_word_accuracy: 0.671  early_stopping: 4/10 0.86977
+stage 45/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:04 • 0:00:00 16.78it/s val_accuracy: 0.866 val_word_accuracy: 0.628  early_stopping: 5/10 0.86977
+stage 46/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:06 • 0:00:00 17.11it/s val_accuracy: 0.867 val_word_accuracy: 0.666  early_stopping: 6/10 0.86977
+stage 47/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:25 • 0:00:00 15.82it/s val_accuracy: 0.87 val_word_accuracy: 0.603  early_stopping: 7/10 0.86977
+stage 48/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:51 • 0:00:00 15.67it/s val_accuracy: 0.871 val_word_accuracy: 0.618  early_stopping: 0/10 0.87095
+stage 49/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:40 • 0:00:00 16.49it/s val_accuracy: 0.871 val_word_accuracy: 0.61  early_stopping: 1/10 0.87095
+stage 50/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:39 • 0:00:00 15.91it/s val_accuracy: 0.872 val_word_accuracy: 0.611  early_stopping: 0/10 0.87216
+stage 51/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:34 • 0:00:00 15.60it/s val_accuracy: 0.872 val_word_accuracy: 0.614  early_stopping: 0/10 0.87234
+stage 52/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:43 • 0:00:00 15.51it/s val_accuracy: 0.872 val_word_accuracy: 0.61  early_stopping: 1/10 0.87234
+stage 53/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:45 • 0:00:00 16.39it/s val_accuracy: 0.8 val_word_accuracy: 0.544  early_stopping: 2/10 0.87234
+stage 54/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:51 • 0:00:00 14.91it/s val_accuracy: 0.868 val_word_accuracy: 0.678  early_stopping: 3/10 0.87234
+stage 55/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:33 • 0:00:00 16.22it/s val_accuracy: 0.867 val_word_accuracy: 0.64  early_stopping: 4/10 0.87234
+stage 56/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:42 • 0:00:00 15.85it/s val_accuracy: 0.853 val_word_accuracy: 0.678  early_stopping: 5/10 0.87234
+stage 57/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:12:28 • 0:00:00 15.93it/s val_accuracy: 0.868 val_word_accuracy: 0.679  early_stopping: 6/10 0.87234
+stage 58/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:14:02 • 0:00:00 13.34it/s val_accuracy: 0.866 val_word_accuracy: 0.664  early_stopping: 7/10 0.87234
+stage 59/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:15:49 • 0:00:00 12.17it/s val_accuracy: 0.869 val_word_accuracy: 0.675  early_stopping: 8/10 0.87234
+stage 60/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:15:45 • 0:00:00 13.02it/s val_accuracy: 0.871 val_word_accuracy: 0.682  early_stopping: 9/10 0.87234
+stage 61/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12153/12153 0:15:41 • 0:00:00 13.10it/s val_accuracy: 0.871 val_word_accuracy: 0.668  early_stopping: 10/10 0.87234
+Moving best model german_handwriting_51.mlmodel (0.8723417520523071) to german_handwriting_best.mlmodel
 ```
 
 ## 2nd Training 2023-05-11
