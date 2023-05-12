@@ -327,9 +327,9 @@ stage 61/∞ ━━━━━━━━━━━━━━━━━━━━━━�
 Moving best model german_handwriting_51.mlmodel (0.8723417520523071) to german_handwriting_best.mlmodel
 ```
 
-## 2nd Training 2023-05-11
+## Training 2023-05-12
 
-This training used additional GT for Kurrentschrift from zenodo/1430157.
+This training used additional GT for Kurrentschrift from the validation set of zenodo/1430157.
 
 ```
 (venv3.9) stweil@ocr-02:~/src/github/mittagessen/kraken/Handschriften$ time ketos compile --format-type xml --files list-20230511.shuf --workers 8 -o /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/lis
@@ -401,5 +401,59 @@ t-20230511.arrow
 [05/11/23 18:34:38] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000400_1.jpg: Line polygon outside of image bounds                                arrow_dataset.py:57
 [05/11/23 18:35:37] WARNING  Invalid line 10 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000316_2.jpg: Line polygon outside of image bounds                               arrow_dataset.py:57
 [05/11/23 18:35:44] WARNING  Invalid line 15 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000316_2.jpg: Line polygon outside of image bounds                               arrow_dataset.py:57
-Extracting lines ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  40% 47942/120244 -:--:-- -:--:--
+[05/11/23 18:39:47] WARNING  Invalid line 5 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000068_2.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 18:42:45] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/2_000244_2.jpg: Line polygon outside of image bounds                                                                  arrow_dataset.py:57
+[05/11/23 18:43:42] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000043_2.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 18:46:37] WARNING  Invalid line 4 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000258_2.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+                    WARNING  Invalid line 6 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000258_2.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 18:47:35] WARNING  Invalid line 11 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000046_1.jpg: Line polygon outside of image bounds                                                                   arrow_dataset.py:57
+[05/11/23 18:50:00] WARNING  Invalid line 28 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000010_2.jpg: Line polygon outside of image bounds                                                                   arrow_dataset.py:57
+[05/11/23 18:50:22] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000259_2.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 18:52:02] WARNING  Invalid line 4 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/Dose_167-168.jpg: Line polygon outside of image bounds                                                                arrow_dataset.py:57
+                    WARNING  Invalid line 5 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/Dose_167-168.jpg: Line polygon outside of image bounds                                                                arrow_dataset.py:57
+[05/11/23 18:53:12] WARNING  Invalid line 22 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000274_2.jpg: Line polygon outside of image bounds                                                                   arrow_dataset.py:57
+[05/11/23 18:56:58] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000192_1.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 19:00:45] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000298_2.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 19:02:01] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000321_2.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 19:02:26] WARNING  Invalid line 47 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000321_2.jpg: Line polygon outside of image bounds                                                                   arrow_dataset.py:57
+[05/11/23 19:05:29] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000040_2.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 19:09:08] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000262_1.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 19:11:19] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000282_2.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 19:13:12] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000439_2.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+                    WARNING  Invalid line 1 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000439_2.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 19:14:53] WARNING  Invalid line 30 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000146_1.jpg: Line polygon outside of image bounds                                                                   arrow_dataset.py:57
+[05/11/23 19:16:40] WARNING  Invalid line 17 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000289_2.jpg: Line polygon outside of image bounds                                                                   arrow_dataset.py:57
+[05/11/23 19:16:53] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000430_1.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 19:17:41] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000202_1.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+                    WARNING  Invalid line 2 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000202_1.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+                    WARNING  Invalid line 3 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000202_1.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 19:17:44] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000209_1.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 19:20:25] WARNING  Invalid line 1 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000188_2.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 19:27:27] WARNING  Invalid line 16 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000348_2.jpg: Line polygon outside of image bounds                                                                   arrow_dataset.py:57
+                    WARNING  Invalid line 17 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000348_2.jpg: Line polygon outside of image bounds                                                                   arrow_dataset.py:57
+[05/11/23 19:27:30] WARNING  Invalid line 34 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/2_000036_2.jpg: Line polygon outside of image bounds                                                                 arrow_dataset.py:57
+[05/11/23 19:29:40] WARNING  Invalid line 43 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000274_1.jpg: Line polygon outside of image bounds                                                                   arrow_dataset.py:57
+[05/11/23 19:31:27] WARNING  Invalid line 2 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000165_1.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 19:37:08] WARNING  Invalid line 3 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000062_2.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 19:37:59] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000421_2.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 19:38:16] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000405_1.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 19:38:29] WARNING  Invalid line 8 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/1_000353_1.jpg: Line polygon outside of image bounds                                                                  arrow_dataset.py:57
+[05/11/23 19:39:35] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000414_2.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 19:49:12] WARNING  Invalid line 34 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000035_1.jpg: Line polygon outside of image bounds                                                                   arrow_dataset.py:57
+[05/11/23 19:50:20] WARNING  Invalid line 5 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000013_2.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 19:52:41] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000052_2.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+                    WARNING  Invalid line 1 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000052_2.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+[05/11/23 19:53:16] WARNING  Invalid line 20 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000190_2.jpg: Line polygon outside of image bounds                                                                   arrow_dataset.py:57
+[05/11/23 19:56:40] WARNING  Invalid line 0 in /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/page/000330_1.jpg: Line polygon outside of image bounds                                                                    arrow_dataset.py:57
+Extracting lines ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  83% 99248/120244 -:--:-- -:--:--
+Output file written to /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/list-20230511.arrow
+
+real    164m10,150s
+user    1292m16,227s
+sys     11m45,785s
+```
+
+```
+(venv3.9) stweil@ocr-02:~/src/github/mittagessen/kraken/Handschriften$ export OMP_NUM_THREADS=1
+(venv3.9) stweil@ocr-02:~/src/github/mittagessen/kraken/Handschriften$ time ketos train -d cuda:0 -f binary -i /home/stweil/.config/kraken/digitue_best.mlmodel -o german_handwriting --resize add -r 0.0002 --precision 16 --batch-size 4 /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/list-20230511.arrow 
 ```
