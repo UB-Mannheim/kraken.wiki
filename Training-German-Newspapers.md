@@ -8,7 +8,7 @@ Dataset: [https://github.com/UB-Mannheim/reichsanzeiger-gt](https://github.com/U
 
 **AustrianNewspapers**  
 NewsEye / READ OCR training dataset from Austrian Newspapers (1864–1911)  
-Dataset: [https://github.com/UB-Mannheim/AustrianNewspapers/](https://github.com/UB-Mannheim/AustrianNewspapers/)
+Dataset: [https://github.com/UB-Mannheim/AustrianNewspapers](https://github.com/UB-Mannheim/AustrianNewspapers)
 
 **Neue Zürcher Zeitung**  
 Ground truth for swiss newspaper "Neue Zürcher Zeitung" (1780–1947)  
@@ -23,9 +23,20 @@ Dataset: [https://github.com/UB-Mannheim/hkb-gt](https://github.com/UB-Mannheim/
 
 ```
 git clone https://github.com/UB-Mannheim/reichsanzeiger-gt
-git clone https://github.com/UB-Mannheim/AustrianNewspapers/
+git clone https://github.com/UB-Mannheim/AustrianNewspapers
 git clone https://github.com/UB-Mannheim/NZZ-black-letter-ground-truth
 git clone https://github.com/UB-Mannheim/hkb-gt
+
+./reichsanzeiger-gt/data/download_images.sh
+mv -r ./reichsanzeiger-gt/data/images/* ./reichsanzeiger-gt/data/reichsanzeiger-1820-1939/GT-PAGE
+./hk-gt/data/download_images_to_page.sh
+
+fdfind -a --full-path './reichsanzeiger-gt/data/reichsanzeiger-1820-1939/' -e xml >> german_newspapers.list
+fdfind -a --full-path './NZZ-black-letter-ground-truth/data' -e xml >> german_newspapers.list 
+fdfind -a --full-path './AustrianNewspapers/data' -e xml >> german_newspapers.list 
+fdfind -a --full-path './hkb-gt/data' -e xml >> german_newspapers.list
+
+shuf < german_newspapers.list | shuf > shuf_german_newspapers.list
 ```
 
 ## Training with basemodel
