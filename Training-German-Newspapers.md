@@ -2,19 +2,19 @@
 
 ## Ground Truth
 
-Reichsanzeiger  
+**Reichsanzeiger**  
 Ground truth for German newspaper "Deutscher Reichsanzeiger und Preußischer Staatsanzeiger" (1819–1945)   
 Dataset: [https://github.com/UB-Mannheim/reichsanzeiger-gt](https://github.com/UB-Mannheim/reichsanzeiger-gt)
 
-AustrianNewspapers  
+**AustrianNewspapers**  
 NewsEye / READ OCR training dataset from Austrian Newspapers (1864–1911)  
 Dataset: [https://github.com/UB-Mannheim/AustrianNewspapers/](https://github.com/UB-Mannheim/AustrianNewspapers/)
 
-Neue Zürcher Zeitung  
+**Neue Zürcher Zeitung**  
 Ground truth for swiss newspaper "Neue Zürcher Zeitung" (1780–1947)  
 Dataset: [https://github.com/UB-Mannheim/NZZ-black-letter-ground-truth](https://github.com/UB-Mannheim/NZZ-black-letter-ground-truth)
 
-HKB  
+**HKB**  
 Ground truth for a political newspaper of the Mannheim region (1931–1945)   
 Dataset: [https://github.com/UB-Mannheim/hkb-gt](https://github.com/UB-Mannheim/hkb-gt)
 
