@@ -2,7 +2,7 @@
 
 ## Ground Truth
 
-**Reichsanzeiger**  
+**Deutscher Reichsanzeiger**  
 Ground truth for German newspaper "Deutscher Reichsanzeiger und Preußischer Staatsanzeiger" (1819–1945)   
 Dataset: [https://github.com/UB-Mannheim/reichsanzeiger-gt](https://github.com/UB-Mannheim/reichsanzeiger-gt)
 
@@ -14,7 +14,7 @@ Dataset: [https://github.com/UB-Mannheim/AustrianNewspapers](https://github.com/
 Ground truth for swiss newspaper "Neue Zürcher Zeitung" (1780–1947)  
 Dataset: [https://github.com/UB-Mannheim/NZZ-black-letter-ground-truth](https://github.com/UB-Mannheim/NZZ-black-letter-ground-truth)
 
-**HKB**  
+**Hakenkreuzbanner**  
 Ground truth for a political newspaper of the Mannheim region (1931–1945)   
 Dataset: [https://github.com/UB-Mannheim/hkb-gt](https://github.com/UB-Mannheim/hkb-gt)
 
