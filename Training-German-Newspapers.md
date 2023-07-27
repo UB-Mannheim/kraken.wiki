@@ -29,7 +29,7 @@ git clone https://github.com/UB-Mannheim/hkb-gt
 
 ./reichsanzeiger-gt/data/download_images.sh
 mv -r ./reichsanzeiger-gt/data/images/* ./reichsanzeiger-gt/data/reichsanzeiger-1820-1939/GT-PAGE
-./hk-gt/data/download_images_to_page.sh
+./hkb-gt/data/download_images_to_page.sh
 
 fdfind -a --full-path './reichsanzeiger-gt/data/reichsanzeiger-1820-1939/' -e xml >> german_newspapers.list
 fdfind -a --full-path './NZZ-black-letter-ground-truth/data' -e xml >> german_newspapers.list 
@@ -43,4 +43,8 @@ shuf < german_newspapers.list | shuf > shuf_german_newspapers.list
 Download basemodel german_print
 ```
 wget https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/kraken/german_print/german_print_best.mlmodel
+```
+Creating an [apache arrow](https://arrow.apache.org/) file with ketos
+```
+time ketos compile --format-type xml --files ./shuf_german_newspapers.list  --workers 12 -o ./german_newspapers.arrow
 ```
