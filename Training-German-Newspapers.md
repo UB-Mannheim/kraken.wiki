@@ -50,3 +50,8 @@ Creating an [apache arrow](https://arrow.apache.org/) file with ketos -> german_
 ```
 time ketos compile --format-type xml --files ./shuf_german_newspapers.list  --workers 12 -o ./german_newspapers.arrow
 ```
+```
+Extracting lines ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 236003/236003 -:--:-- -:--:--
+Output file written to ./german_newspapers.arrow
+ketos compile --format-type xml --files ./shuf_german_newspapers.list  12 -o   25965,31s user 14011,24s system 1173% cpu 56:45,47 total
+```
