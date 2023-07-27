@@ -1,4 +1,4 @@
-# Training of kraken model for German handwriting
+# Training of kraken model for German newspapers
 
 ## Ground Truth
 
