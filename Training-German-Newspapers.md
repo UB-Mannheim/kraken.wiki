@@ -14,7 +14,7 @@ Neue Zürcher Zeitung
 Ground truth for swiss newspaper "Neue Zürcher Zeitung" (1780–1947)  
 Dataset: [https://github.com/UB-Mannheim/NZZ-black-letter-ground-truth](https://github.com/UB-Mannheim/NZZ-black-letter-ground-truth)
 
-Hakenkreuzbanner  
+HKB  
 Ground truth for a political newspaper of the Mannheim region (1931–1945)   
 Dataset: [https://github.com/UB-Mannheim/hkb-gt](https://github.com/UB-Mannheim/hkb-gt)
 
