@@ -6,7 +6,7 @@
 Ground truth for German newspaper "Deutscher Reichsanzeiger und Preußischer Staatsanzeiger" (1819–1945)   
 Dataset: [https://github.com/UB-Mannheim/reichsanzeiger-gt](https://github.com/UB-Mannheim/reichsanzeiger-gt)
 
-**AustrianNewspapers**  
+**Austrian Newspapers**  
 NewsEye / READ OCR training dataset from Austrian Newspapers (1864–1911)  
 Dataset: [https://github.com/UB-Mannheim/AustrianNewspapers](https://github.com/UB-Mannheim/AustrianNewspapers)
 
