@@ -37,6 +37,8 @@ fdfind -a --full-path './AustrianNewspapers/data' -e xml >> german_newspapers.li
 fdfind -a --full-path './hkb-gt/data' -e xml >> german_newspapers.list
 
 shuf < german_newspapers.list | shuf > shuf_german_newspapers.list
+
+export OMP_NUM_THREADS=1
 ```
 
 ## Training with basemodel
