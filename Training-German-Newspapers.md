@@ -46,7 +46,7 @@ Download basemodel german_print
 ```
 wget https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/kraken/german_print/german_print_best.mlmodel
 ```
-Creating an [apache arrow](https://arrow.apache.org/) file with ketos
+Creating an [apache arrow](https://arrow.apache.org/) file with ketos -> german_newspapers.arrow is about 4 GB in size
 ```
 time ketos compile --format-type xml --files ./shuf_german_newspapers.list  --workers 12 -o ./german_newspapers.arrow
 ```
