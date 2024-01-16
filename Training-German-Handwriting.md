@@ -329,7 +329,7 @@ Moving best model german_handwriting_51.mlmodel (0.8723417520523071) to german_h
 
 ## Training 2023-05-12
 
-This training used additional GT for Kurrentschrift from the validation set of zenodo/1430157.
+This training used additional GT for Kurrentschrift from the validation set of Staatsarchiv Zürich Regierungsratsbeschlüsse (HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX).
 
 ```
 (venv3.9) stweil@ocr-02:~/src/github/mittagessen/kraken/Handschriften$ time ketos compile --format-type xml --files list-20230511.shuf --workers 8 -o /data/stweil/HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX/lis
