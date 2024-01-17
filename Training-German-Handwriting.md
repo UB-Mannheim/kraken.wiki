@@ -1,6 +1,15 @@
 # Training of kraken model for German handwriting
 
-## Ground Truth
+`german_handwriting` is a model which was trained for the recognition of handwritten (German) texts.
+
+The first training used 4 ground truth data sets. A 2nd training added another data set, and the 3rd training added one more again.
+All three trainings were based on the model [_digitue_best_](https://github.com/UB-Mannheim/digitue-gt/wiki/Training-with-Kraken), a kraken model for printed text.
+
+The latest model file _german_handwriting.mlmodel_ for Kraken OCR is available from Zenodo (DOI [10.5281/zenodo.7933462](https://zenodo.org/doi/10.5281/zenodo.7933462)).
+
+Data from all training processes including intermediate results can be found at https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/kraken/german_handwriting/.
+
+## Ground Truth for first training
 
 _Konsilien 1659-1665. Tübingen. http://doi.org/10.20345/digitue.23865_
 
@@ -538,3 +547,10 @@ real    939m21,370s
 user    1393m24,389s
 sys     45m19,526s
 ```
+
+## Training – plans for the future
+
+The trainings above where based on the kraken model _digitue_best_.
+Future trainings could use the newer model _german_print_.
+In addition, more or improved ground truth data sets should be used for the training.
+Perhaps synthetic data (error free!) could also help.
