@@ -14,6 +14,10 @@ Dataset: [https://github.com/UB-Mannheim/AustrianNewspapers](https://github.com/
 Ground truth for swiss newspaper "Neue Zürcher Zeitung" (1780–1947)  
 Dataset: [https://github.com/UB-Mannheim/NZZ-black-letter-ground-truth](https://github.com/UB-Mannheim/NZZ-black-letter-ground-truth)
 
+(based on STRÖBEL, Phillip; CLEMATIDE, Simon.
+Improving OCR of black letter<br>
+in historical newspapers: the unreasonable effectiveness of HTR models on low-resolution images. 2019.)
+
 **Hakenkreuzbanner**  
 Ground truth for a political newspaper of the Mannheim region (1931–1945)   
 Dataset: [https://github.com/UB-Mannheim/hkb-gt](https://github.com/UB-Mannheim/hkb-gt)
