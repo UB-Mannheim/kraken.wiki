@@ -1,6 +1,7 @@
 # Training of kraken model for German print
 
 _german_print_ is a model which was trained from 2023-05-15 until 2023-05-16 for the recognition of printed (German) texts.
+The goal was to get a generic model which can be used with prints of all epochs, ranging from 15th incunabula until 20th century prints. 
 
 ## Ground Truth
 
@@ -15,7 +16,7 @@ That data sets include texts from 15th to 20th century with a large focus on new
 ## Preparing data for training
 
 Most data sets only include the ground truth texts and rules how to get the images.
-So the missing images must be downloaded before training can start.
+So the missing images must be downloaded before the training can start.
 
 ## Training with large dataset
 
@@ -287,3 +288,6 @@ stage 10/∞ ━━━━━━━━━━━━━━━━━━━━━━�
 stage 10/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 19223/19223 0:32:21 • 0:00:00 9.53it/s  val_accuracy: 0.986 val_word_accuracy: 0.955  early_stopping: 2/10 0.98626
 Validation ━━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 238/2136    0:00:09 • 0:01:16 25.23it/s                                               early_stopping: 2/10 0.98626
 ```
+
+## Future trainings
+
