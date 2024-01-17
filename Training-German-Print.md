@@ -2,10 +2,10 @@
 
 _german_print_ is a model which was trained from 2023-05-15 until 2023-05-16 for the recognition of printed (German) texts.
 
+## Ground Truth
+
 The training used four ground truth data sets with 676 PAGE XML files / 187482 text lines.
 That data sets include texts from 15th to 20th century with a large focus on 19th century.
-
-## Ground Truth
 
 * [AustrianNewspapers](https://github.com/UB-Mannheim/AustrianNewspapers/)
 * [digi-gt](https://github.com/UB-Mannheim/digi-gt/)
