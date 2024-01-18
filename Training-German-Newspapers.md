@@ -82,7 +82,7 @@ More detailed information about the specific network topologies, their parameter
 Evaluation (also includes a newly trained Tesseract model (german_newspapers) and the current best Tesseract model for historical sources (frak2021).
 The evaluation set contains pages from the newspaper Hakenkreuzbanner, which were not included in the training!
 
-📁 Top models for /home/jkamlah/Documents/projects/OCR-D/Models/Evaluation/german_print/hkb_1941-09-03_0005  
+📁 Top models for hkb_1941-09-03_0005  
 🥇   99.58  	Kraken_german_newspapers_default_deep   
 🥈   99.57  	Kraken_german_newspapers_htr+   
 🥉   99.57  	Kraken_german_newspapers_default   
@@ -91,7 +91,7 @@ The evaluation set contains pages from the newspaper Hakenkreuzbanner, which wer
 ☁️   99.16  	Tesseract_german_newspapers  
 ☁️   98.02  	Tesseract_frak2021  
   
-📁 Top models for /home/jkamlah/Documents/projects/OCR-D/Models/Evaluation/german_print/hkb_1945-01-01_0022   
+📁 Top models for hkb_1945-01-01_0022   
 🥇   99.01  	Kraken_german_newspapers_default_deep  
 🥈   99.00  	Kraken_german_newspapers_default  
 🥉   98.96  	Kraken_german_newspapers_htr+  
@@ -100,7 +100,7 @@ The evaluation set contains pages from the newspaper Hakenkreuzbanner, which wer
 ☁️   96.20  	Tesseract_frak2021  
 ☁️   96.20  	Tesseract_german_newspapers  
   
-📁 Top models for /home/jkamlah/Documents/projects/OCR-D/Models/Evaluation/german_print/hkb_1931-01-03_0011   
+📁 Top models for hkb_1931-01-03_0011   
 🥇   100.00  	Kraken_german_newspapers_sdg  
 🥈   100.00  	Kraken_german_newspapers_default_deep  
 🥉   100.00  	Kraken_german_newspapers_default  
@@ -109,7 +109,7 @@ The evaluation set contains pages from the newspaper Hakenkreuzbanner, which wer
 ☁️   99.41  	Tesseract_german_newspapers  
 ☁️   99.12  	Tesseract_frak2021  
    
-📁 Top models for /home/jkamlah/Documents/projects/OCR-D/Models/Evaluation/german_print/hkb_1937-11-21_0026  
+📁 Top models for hkb_1937-11-21_0026  
 🥇   99.77  	Kraken_german_newspapers_sdg  
 🥈   99.77  	Kraken_german_newspapers_default   
 🥉   99.77  	Kraken_german_newspapers_gpt  
@@ -118,7 +118,7 @@ The evaluation set contains pages from the newspaper Hakenkreuzbanner, which wer
 ☁️   99.48  	Tesseract_german_newspapers  
 ☁️   99.01  	Tesseract_frak2021  
   
-📁 Top models for /home/jkamlah/Documents/projects/OCR-D/Models/Evaluation/german_print/hkb_1943-04-01_0008  
+📁 Top models for hkb_1943-04-01_0008   
 🥇   99.62  	Kraken_german_newspapers_htr+  
 🥈   99.55  	Kraken_german_newspapers_default  
 🥉   99.54  	Kraken_german_newspapers_gpt  
@@ -127,7 +127,7 @@ The evaluation set contains pages from the newspaper Hakenkreuzbanner, which wer
 ☁️   99.11  	Tesseract_german_newspapers  
 ☁️   97.95  	Tesseract_frak2021  
   
-📁 Top models for /home/jkamlah/Documents/projects/OCR-D/Models/Evaluation/german_print/hkb_1931-01-03_0003 
+📁 Top models for hkb_1931-01-03_0003   
 🥇   99.77  	Kraken_german_newspapers_default  
 🥈   99.76  	Kraken_german_newspapers_default_deep  
 🥉   99.70  	Kraken_german_newspapers_gpt  
@@ -137,10 +137,10 @@ The evaluation set contains pages from the newspaper Hakenkreuzbanner, which wer
 ☁️   98.58  	Tesseract_frak2021 
   
 🎽 Top models over all  
-🥇   99.70  	Kraken_german_newspapers_default  
-🥈   99.68  	Kraken_german_newspapers_default_deep  
-🥉   99.65  	Kraken_german_newspapers_htr+  
-☁️   99.64  	Kraken_german_newspapers_gpt  
-☁️   99.59  	Kraken_german_newspapers_sdg  
-☁️   99.09  	Tesseract_german_newspapers 
-☁️   98.42  	Tesseract_frak2021  
+🥇   99.70  	Kraken_german_newspapers_default   
+🥈   99.68  	Kraken_german_newspapers_default_deep   
+🥉   99.65  	Kraken_german_newspapers_htr+   
+☁️   99.64  	Kraken_german_newspapers_gpt   
+☁️   99.59  	Kraken_german_newspapers_sdg   
+☁️   99.09  	Tesseract_german_newspapers   
+☁️   98.42  	Tesseract_frak2021   
