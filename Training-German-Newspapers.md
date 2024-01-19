@@ -556,70 +556,68 @@ Evaluation also includes a newly trained Tesseract model (german_newspapers) and
 All topologies are quite similar in their results and should be trained on a larger dataset to test the potential of more complex neural network structures.   
 For this or similar datasets, we recommend using the **kraken** topology as it is the smallest model and gives the best results.
 ```
-📁 Top models for hkb_1941-09-03_0005  
-🥇   99.58  	Kraken_german_newspapers_default_deep   
-🥈   99.57  	Kraken_german_newspapers_htr+   
-🥉   99.57  	Kraken_german_newspapers_default   
-☁️   99.56  	Kraken_german_newspapers_sdg  
-☁️   99.56  	Kraken_german_newspapers_gpt  
-☁️   99.16  	Tesseract_german_newspapers  
-☁️   98.02  	Tesseract_frak2021  
-  
-📁 Top models for hkb_1945-01-01_0022   
-🥇   99.01  	Kraken_german_newspapers_default_deep  
-🥈   99.00  	Kraken_german_newspapers_default  
-🥉   98.96  	Kraken_german_newspapers_htr+  
-☁️   98.80  	Kraken_german_newspapers_gpt  
-☁️   98.79  	Kraken_german_newspapers_sdg  
-☁️   96.20  	Tesseract_german_newspapers  
-☁️   96.20  	Tesseract_frak2021  
+📁 Top models for /home/jkamlah/Documents/projects/OCR-D/Models/Evaluation/german_print/hkb_1941-09-03_0005 
+🥇   99.58  	Kraken_german_newspapers_default_deep
+🥈   99.57  	Kraken_german_newspapers_htr+
+🥉   99.57  	Kraken_german_newspapers_default
+☁️   99.56  	Kraken_german_newspapers_sdg
+☁️   99.56  	Kraken_german_newspapers_gpt
+☁️   99.16  	Tesseract_german_newspapers
+☁️   98.02  	Tesseract_frak2021
+☁️   97.47  	Kraken_digi_tue
+📁 Top models for /home/jkamlah/Documents/projects/OCR-D/Models/Evaluation/german_print/hkb_1931-01-03_0003 
+🥇   99.77  	Kraken_german_newspapers_default
+🥈   99.76  	Kraken_german_newspapers_default_deep
+🥉   99.70  	Kraken_german_newspapers_gpt
+☁️   99.68  	Kraken_german_newspapers_htr+
+☁️   99.61  	Kraken_german_newspapers_sdg
+☁️   99.50  	Kraken_digi_tue
+☁️   99.12  	Tesseract_german_newspapers
+☁️   98.58  	Tesseract_frak2021
+📁 Top models for /home/jkamlah/Documents/projects/OCR-D/Models/Evaluation/german_print/hkb_1943-04-01_0008 
+🥇   99.62  	Kraken_german_newspapers_htr+
+🥈   99.55  	Kraken_german_newspapers_default
+🥉   99.54  	Kraken_german_newspapers_gpt
+☁️   99.52  	Kraken_german_newspapers_default_deep
+☁️   99.48  	Kraken_german_newspapers_sdg
+☁️   99.11  	Tesseract_german_newspapers
+☁️   98.75  	Kraken_digi_tue
+☁️   97.95  	Tesseract_frak2021
+📁 Top models for /home/jkamlah/Documents/projects/OCR-D/Models/Evaluation/german_print/hkb_1931-01-03_0011 
+🥇   100.00  	Kraken_german_newspapers_sdg
+🥈   100.00  	Kraken_german_newspapers_default_deep
+🥉   100.00  	Kraken_german_newspapers_default
+☁️   99.80  	Kraken_german_newspapers_gpt
+☁️   99.79  	Kraken_german_newspapers_htr+
+☁️   99.52  	Kraken_digi_tue
+☁️   99.41  	Tesseract_german_newspapers
+☁️   99.12  	Tesseract_frak2021
+📁 Top models for /home/jkamlah/Documents/projects/OCR-D/Models/Evaluation/german_print/hkb_1937-11-21_0026 
+🥇   99.77  	Kraken_german_newspapers_sdg
+🥈   99.77  	Kraken_german_newspapers_default
+🥉   99.77  	Kraken_german_newspapers_gpt
+☁️   99.73  	Kraken_german_newspapers_default_deep
+☁️   99.68  	Kraken_german_newspapers_htr+
+☁️   99.48  	Tesseract_german_newspapers
+☁️   99.25  	Kraken_digi_tue
+☁️   99.01  	Tesseract_frak2021
+📁 Top models for /home/jkamlah/Documents/projects/OCR-D/Models/Evaluation/german_print/hkb_1945-01-01_0022 
+🥇   99.01  	Kraken_german_newspapers_default_deep
+🥈   99.00  	Kraken_german_newspapers_default
+🥉   98.96  	Kraken_german_newspapers_htr+
+☁️   98.80  	Kraken_german_newspapers_gpt
+☁️   98.79  	Kraken_german_newspapers_sdg
+☁️   97.63  	Kraken_digi_tue
+☁️   96.20  	Tesseract_frak2021
+☁️   96.20  	Tesseract_german_newspapers
 
-  
-📁 Top models for hkb_1931-01-03_0011   
-🥇   100.00  	Kraken_german_newspapers_sdg  
-🥈   100.00  	Kraken_german_newspapers_default_deep  
-🥉   100.00  	Kraken_german_newspapers_default  
-☁️   99.80  	Kraken_german_newspapers_gpt  
-☁️   99.79  	Kraken_german_newspapers_htr+  
-☁️   99.41  	Tesseract_german_newspapers  
-☁️   99.12  	Tesseract_frak2021  
-   
-📁 Top models for hkb_1937-11-21_0026  
-🥇   99.77  	Kraken_german_newspapers_sdg  
-🥈   99.77  	Kraken_german_newspapers_default   
-🥉   99.77  	Kraken_german_newspapers_gpt  
-☁️   99.73  	Kraken_german_newspapers_default_deep  
-☁️   99.68  	Kraken_german_newspapers_htr+  
-☁️   99.48  	Tesseract_german_newspapers  
-☁️   99.01  	Tesseract_frak2021  
-  
-📁 Top models for hkb_1943-04-01_0008   
-🥇   99.62  	Kraken_german_newspapers_htr+  
-🥈   99.55  	Kraken_german_newspapers_default  
-🥉   99.54  	Kraken_german_newspapers_gpt  
-☁️   99.52  	Kraken_german_newspapers_default_deep  
-☁️   99.48  	Kraken_german_newspapers_sdg  
-☁️   99.11  	Tesseract_german_newspapers  
-☁️   97.95  	Tesseract_frak2021  
-  
-📁 Top models for hkb_1931-01-03_0003   
-🥇   99.77  	Kraken_german_newspapers_default  
-🥈   99.76  	Kraken_german_newspapers_default_deep  
-🥉   99.70  	Kraken_german_newspapers_gpt  
-☁️   99.68  	Kraken_german_newspapers_htr+  
-☁️   99.61  	Kraken_german_newspapers_sdg  
-☁️   99.12  	Tesseract_german_newspapers  
-☁️   98.58  	Tesseract_frak2021 
-  
 🎽 Top models over all
 🥇   99.61  	Kraken_german_newspapers_default
 🥈   99.60  	Kraken_german_newspapers_default_deep
 🥉   99.55  	Kraken_german_newspapers_htr+
 ☁️   99.54  	Kraken_german_newspapers_sdg
 ☁️   99.53  	Kraken_german_newspapers_gpt
-☁️   99.46  	Kraken_german_print
 ☁️   98.75  	Tesseract_german_newspapers
 ☁️   98.69  	Kraken_digi_tue
 ☁️   98.15  	Tesseract_frak2021
-
 ```
