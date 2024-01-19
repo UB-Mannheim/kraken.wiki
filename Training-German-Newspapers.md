@@ -611,12 +611,15 @@ For this or similar datasets, we recommend using the **kraken** topology as it i
 ☁️   99.12  	Tesseract_german_newspapers  
 ☁️   98.58  	Tesseract_frak2021 
   
-🎽 Top models over all  
-🥇   99.70  	Kraken_german_newspapers_default   
-🥈   99.68  	Kraken_german_newspapers_default_deep   
-🥉   99.65  	Kraken_german_newspapers_htr+   
-☁️   99.64  	Kraken_german_newspapers_gpt   
-☁️   99.59  	Kraken_german_newspapers_sdg   
-☁️   99.09  	Tesseract_german_newspapers   
-☁️   98.42  	Tesseract_frak2021   
+🎽 Top models over all
+🥇   99.61  	Kraken_german_newspapers_default
+🥈   99.60  	Kraken_german_newspapers_default_deep
+🥉   99.55  	Kraken_german_newspapers_htr+
+☁️   99.54  	Kraken_german_newspapers_sdg
+☁️   99.53  	Kraken_german_newspapers_gpt
+☁️   99.46  	Kraken_german_print
+☁️   98.75  	Tesseract_german_newspapers
+☁️   98.69  	Kraken_digi_tue
+☁️   98.15  	Tesseract_frak2021
+
 ```
