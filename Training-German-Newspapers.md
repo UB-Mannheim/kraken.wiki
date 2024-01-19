@@ -571,8 +571,9 @@ For this or similar datasets, we recommend using the **kraken** topology as it i
 🥉   98.96  	Kraken_german_newspapers_htr+  
 ☁️   98.80  	Kraken_german_newspapers_gpt  
 ☁️   98.79  	Kraken_german_newspapers_sdg  
-☁️   96.20  	Tesseract_frak2021  
 ☁️   96.20  	Tesseract_german_newspapers  
+☁️   96.20  	Tesseract_frak2021  
+
   
 📁 Top models for hkb_1931-01-03_0011   
 🥇   100.00  	Kraken_german_newspapers_sdg  
