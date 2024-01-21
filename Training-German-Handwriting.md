@@ -5,11 +5,14 @@
 The first training used 4 ground truth data sets. A 2nd training added another data set, and the 3rd training added one more again.
 All three trainings were based on the model [_digitue_best_](https://github.com/UB-Mannheim/digitue-gt/wiki/Training-with-Kraken), a kraken model for printed text.
 
-The latest model file _german_handwriting.mlmodel_ for Kraken OCR is available from Zenodo (DOI [10.5281/zenodo.7933462](https://zenodo.org/doi/10.5281/zenodo.7933462)).
+The latest model file _german_handwriting.mlmodel_ for Kraken OCR is available from Zenodo:<br>
+Weil, S. (2023). HTR model for German manuscripts trained from several datasets. Zenodo. https://doi.org/10.5281/zenodo.7933463
 
 Data from all training processes including intermediate results can be found at https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/kraken/german_handwriting/.
 
-## Ground Truth for first training
+## Ground Truth
+
+### 1st Training
 
 _Konsilien 1659-1665. Tübingen. http://doi.org/10.20345/digitue.23865_
 
@@ -18,6 +21,18 @@ _Tobias Grüning, Gundram Leifert, Johannes Michael, Tobias Strauß, Max Weidema
 _Sánchez, Joan Andreu, Romero, Verónica, Toselli, Alejandro H., & Vidal, Enrique. (2016). READ dataset Bozen [Data set]. Zenodo. https://doi.org/10.5281/zenodo.218236_
 
 _Hodel, Tobias, Schoch, David, & Dängeli, Peter. (2021). Handwritten Text Recognition Ground Truth Set: StABS Ratsbücher O10, Urfehdenbuch X (1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.5153263_
+
+### 2nd Training
+
+Like 1st training plus
+
+_https://github.com/ubtue/Ground-Truth/_
+
+### 3rd Training
+
+Like 2nd training plus data exported from Transkribus
+
+_Kurrentschrift from the validation set of Staatsarchiv Zürich Regierungsratsbeschlüsse (HTR_Validation_Set_StAZH_RRB_German_Kurrent_XIX)_
 
 ## Preparing data for training
 
