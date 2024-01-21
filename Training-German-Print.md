@@ -1,7 +1,12 @@
 # Training of kraken model for German print
 
 _german_print_ is a model which was trained from 2023-05-15 until 2023-05-16 for the recognition of printed (German and Latin) texts.
-The goal was to get a generic model which can be used with prints of all epochs, ranging from 15th incunabula until 20th century prints. 
+The goal was to get a generic model which can be used with prints of all epochs, ranging from 15th incunabula until 20th century prints.
+
+The latest model file german_print.mlmodel for Kraken OCR is available from Zenodo:<br>
+Weil, S., Kamlah, J., & Schmidt, T. (2023). OCR model for German prints trained from several datasets. Zenodo. https://doi.org/10.5281/zenodo.10519596 
+
+Data from all training processes including intermediate results can be found at https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/kraken/german_print/.
 
 ## Ground Truth
 
