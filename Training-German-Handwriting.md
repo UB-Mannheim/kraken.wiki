@@ -6,7 +6,7 @@ The first training used 4 ground truth data sets. A 2nd training added another d
 All three trainings were based on the model [_digitue_best_](https://github.com/UB-Mannheim/digitue-gt/wiki/Training-with-Kraken), a kraken model for printed text.
 
 The latest model file _german_handwriting.mlmodel_ for Kraken OCR is available from Zenodo:<br>
-Weil, S. (2023). HTR model for German manuscripts trained from several datasets. Zenodo. https://doi.org/10.5281/zenodo.7933463
+_Weil, S. (2023). HTR model for German manuscripts trained from several datasets. Zenodo. https://doi.org/10.5281/zenodo.7933463_
 
 Data from all training processes including intermediate results can be found at https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/kraken/german_handwriting/.
 
